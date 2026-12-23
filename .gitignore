@@ -1,0 +1,32 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Build outputs
+build/
+dist/
+*.exe
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Local application data
+data/
+*.db
+*.sqlite3
+
+# Sensitive configuration
+.env
+.env.*
+
+# Logs
+*.log
+
+# Generated PyInstaller configuration
+*.spec
